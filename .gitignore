@@ -1,0 +1,38 @@
+# Archivos de compilación y salida de Gradle
+*.apk
+*.aar
+*.ap_
+*.aab
+*.dex
+*.class
+/build/
+/*/build/
+.externalNativeBuild
+.cxx
+.gradle/
+
+# Configuración de IDE (Android Studio / IntelliJ)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Archivo de configuración local (Ruta del SDK local)
+local.properties
+
+# Capturas e inspecciones de Android Studio
+/captures
+
+# Logs y temporales del SO
+*.log
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Claves de firma y certificados
+*.jks
+*.keystore

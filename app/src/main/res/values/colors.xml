@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Medical Palette -->
+    <color name="primary">#4A89DC</color>
+    <color name="primary_variant">#357BD8</color>
+    <color name="background_health">#F4F9FD</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="text_dark">#223344</color>
+    <color name="text_gray">#778899</color>
+    <color name="success_green">#10B981</color>
+    <color name="warning_orange">#F59E0B</color>
+    <color name="error_red">#EF4444</color>
+
+    <!-- Legacy support -->
+    <color name="purple_500">#4A89DC</color>
+    <color name="purple_700">#357BD8</color>
+</resources>
